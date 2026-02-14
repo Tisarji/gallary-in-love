@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+:root {
+	--background: #ffffff;
+	--foreground: #171717;
+	--font-dm-serif: 'DM Serif Display', serif;
+	--font-outfit: 'Outfit', sans-serif;
+	--font-chonburi: 'Chonburi', serif;
+	--font-prompt: 'Prompt', sans-serif;
+}
+
+@theme {
+	--color-primary-teal: #008080;
+	--color-soft-teal: #e0f2f1;
+	--color-ocean-blue: #006064;
+	--font-serif: var(--font-dm-serif), var(--font-chonburi);
+	--font-sans: var(--font-outfit), var(--font-prompt);
+}
+
+body {
+	margin: 0;
+	padding: 0;
+	font-family: var(--font-outfit), var(--font-prompt), sans-serif;
+	color: #2c3e50;
+
+	/* Animated Mesh Gradient Background */
+	background: radial-gradient(at 0% 0%, hsla(189, 100%, 96%, 1) 0, transparent 50%),
+		radial-gradient(at 50% 0%, hsla(175, 100%, 92%, 1) 0, transparent 50%),
+		radial-gradient(at 100% 0%, hsla(178, 100%, 94%, 1) 0, transparent 50%),
+		radial-gradient(at 0% 50%, hsla(175, 100%, 96%, 1) 0, transparent 50%),
+		radial-gradient(at 100% 50%, hsla(173, 100%, 93%, 1) 0, transparent 50%),
+		radial-gradient(at 0% 100%, hsla(189, 100%, 96%, 1) 0, transparent 50%),
+		radial-gradient(at 50% 100%, hsla(175, 100%, 92%, 1) 0, transparent 50%),
+		radial-gradient(at 100% 100%, hsla(178, 100%, 94%, 1) 0, transparent 50%);
+	background-size: 200% 200%;
+	animation: bg-move 15s ease infinite alternate;
+	min-height: 100vh;
+}
+
+@keyframes bg-move {
+	0% {
+		background-position: 0% 50%;
+	}
+
+	50% {
+		background-position: 100% 50%;
+	}
+
+	100% {
+		background-position: 0% 50%;
+	}
+}
+
+/* Glassmorphism Configuration */
+.glass-card {
+	background: rgba(255, 255, 255, 0.65);
+	backdrop-filter: blur(12px);
+	-webkit-backdrop-filter: blur(12px);
+	border: 1px solid rgba(255, 255, 255, 0.5);
+	box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+}
+
+.glass-text {
+	text-shadow: 0 2px 10px rgba(0, 128, 128, 0.1);
+}
+
+.glass-modal .ant-modal-content {
+	padding: 0 !important;
+	overflow: hidden;
+	border-radius: 2rem !important;
+	background: rgba(255, 255, 255, 0.95) !important;
+}
+
+/* Custom Scrollbar for sweetness */
+::-webkit-scrollbar {
+	width: 8px;
+}
+
+::-webkit-scrollbar-track {
+	background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+	background: rgba(0, 128, 128, 0.2);
+	border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+	background: rgba(0, 128, 128, 0.4);
+}
