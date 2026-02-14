@@ -1,4 +1,5 @@
 # Our Love Gallery 💖
+<img width="1165" height="591" alt="image" src="https://github.com/user-attachments/assets/e640d9fa-c68f-4f69-b780-0d0443383db7" />
 
 A romantic, interactive memory gallery web application built for Valentine's Day.
 
