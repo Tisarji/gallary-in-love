@@ -20,7 +20,8 @@
 body {
 	margin: 0;
 	padding: 0;
-	font-family: var(--font-outfit), var(--font-prompt), sans-serif;
+	font-family: 'Outfit', 'Prompt', sans-serif;
+	/* Explicit fallback for Safari */
 	color: #2c3e50;
 
 	/* Animated Mesh Gradient Background */

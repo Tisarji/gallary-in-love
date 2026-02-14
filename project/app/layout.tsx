@@ -41,7 +41,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${dmSerif.variable} ${outfit.variable} ${chonburi.variable} ${prompt.variable}`}>
-      <body className="font-sans antialiased relative">
+      <body className={`font-sans antialiased relative ${outfit.className}`}>
         <BackgroundDecoration />
         <AntdRegistry>
           <ConfigProvider
